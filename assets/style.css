@@ -1,0 +1,139 @@
+/*
+    Spectra Analytics - Aurora Theme
+    Dark mode, glassmorphism, with neon cyan and magenta accents.
+*/
+
+/* Import a modern web font */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap');
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Background Gradients */
+.stApp {
+    background-color: #0b0f19;
+    background-image: radial-gradient(circle at 15% 50%, rgba(255, 0, 127, 0.08), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(0, 242, 254, 0.08), transparent 25%);
+    background-attachment: fixed;
+    color: #e2e8f0;
+}
+
+/* Fix Streamlit Top Header (make it transparent) */
+[data-testid="stHeader"] {
+    background-color: transparent !important;
+}
+
+/* Sidebar Customization */
+[data-testid="stSidebar"] {
+    background-color: rgba(11, 15, 25, 0.7) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Stylize standard Streamlit Metric Cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg, rgba(20, 25, 35, 0.6), rgba(15, 20, 28, 0.6));
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-left: 4px solid #00f2fe;
+    border-radius: 12px;
+    padding: 1rem !important;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #94a3b8 !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.85rem;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 2.2rem !important;
+    font-weight: 800;
+    color: #ffffff;
+    background: -webkit-linear-gradient(45deg, #00f2fe 0%, #4facfe 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+.stButton>button {
+    background: linear-gradient(90deg, #ff007f 0%, #7928ca 100%);
+    color: white !important;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 0, 127, 0.3);
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 0, 127, 0.5);
+    border: none;
+    color: white !important;
+}
+
+/* Inputs / Text Areas */
+div[data-baseweb="input"]>div {
+    background-color: rgba(20, 25, 35, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: white;
+}
+
+div[data-baseweb="input"]>div:focus-within {
+    border-color: #00f2fe;
+    box-shadow: 0 0 0 1px #00f2fe;
+}
+
+/* Custom Dataframe / Table styling */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Headers */
+h1 {
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+    background: -webkit-linear-gradient(45deg, #ff007f 0%, #00f2fe 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0 !important;
+}
+
+h2,
+h3 {
+    font-weight: 700 !important;
+    color: #f8fafc !important;
+}
+
+hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* AI Insight Panel (Alerts) Fixes */
+[data-testid="stAlert"] {
+    background-color: rgba(20, 25, 35, 0.8) !important;
+    border: 1px solid rgba(0, 242, 254, 0.3) !important;
+    border-radius: 12px;
+}
+
+[data-testid="stAlert"] p {
+    color: #e2e8f0 !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    letter-spacing: 0.2px !important;
+    word-spacing: 1px !important;
+    line-height: 1.6 !important;
+}

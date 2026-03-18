@@ -1,0 +1,26 @@
+claim_id,policy_holder,policy_type,claim_amount,claim_status,region,incident_date
+CLM001,John Smith,Health,5000,Approved,North,2023-01-15
+CLM002,Sarah Johnson,Auto,2500,Approved,South,2023-02-10
+CLM003,Michael Brown,Home,8000,Pending,East,2023-03-05
+CLM004,Emily Davis,Health,1200,Approved,West,2023-04-20
+CLM005,Robert Wilson,Auto,3500,Rejected,North,2023-05-12
+CLM006,Jessica Taylor,Home,15000,Pending,South,2023-06-18
+CLM007,David Anderson,Health,800,Approved,East,2023-07-22
+CLM008,Linda Thomas,Auto,4200,Approved,West,2023-08-30
+CLM009,James Jackson,Home,12000,Rejected,North,2023-09-14
+CLM010,Mary White,Health,300,Approved,South,2023-10-05
+CLM011,William Harris,Auto,1800,Pending,East,2023-11-20
+CLM012,Elizabeth Martin,Home,6500,Approved,West,2023-12-08
+CLM013,Richard Thompson,Health,2200,Approved,North,2024-01-18
+CLM014,Susan Garcia,Auto,5500,Rejected,South,2024-02-25
+CLM015,Joseph Martinez,Home,9000,Pending,East,2024-03-10
+CLM016,Margaret Robinson,Health,1500,Approved,West,2024-04-15
+CLM017,Thomas Clark,Auto,3200,Approved,North,2024-05-22
+CLM018,Dorothy Rodriguez,Home,11000,Approved,South,2024-06-30
+CLM019,Charles Lewis,Health,600,Pending,East,2024-07-12
+CLM020,Lisa Lee,Auto,4800,Rejected,West,2024-08-18
+CLM021,Christopher Walker,Home,7500,Approved,North,2024-09-05
+CLM022,Karen Hall,Health,4000,Approved,South,2024-10-20
+CLM023,Daniel Allen,Auto,2100,Pending,East,2024-11-15
+CLM024,Nancy Young,Home,14000,Approved,West,2024-12-10
+CLM025,Matthew Hernandez,Health,900,Rejected,North,2025-01-08

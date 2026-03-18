@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+python-dotenv
+groq
+openai
+numpy
+fpdf2
+kaleido
+pytest
+
